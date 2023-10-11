@@ -1,0 +1,15 @@
+# Meeting Minutes - Oct 11, 2023 - 3pm 
+
+* All 6 members present at the meeting
+* Setting Up Initial Tasks 
+  * CRC Cards - 3 members to work on it
+     * Data Layer
+     * Database
+  * UI Layer - 3 members to work on it 
+     * using Figma
+     * using Fragments
+* Discussed Product Backlog
+* Discussed Architecture for the App
+* Brainstormed some ideas to make the app unique
+  * Menu Buttons at the bottom
+* Discussed Project Part 2 Deliverables
