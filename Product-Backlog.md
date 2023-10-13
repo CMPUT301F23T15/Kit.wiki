@@ -9,6 +9,7 @@
 ## List of Items
 | User Story ID | Description | Story Points |  Risk Level | Status |
 | --- | ---| --- | ---| --- |
+| US 02.01.01 | As an owner, I want to see a list of my items. | 1 | Low | -- |
 | US 02.02.01 | As an owner, I want to see the total estimated value of the shown items in the list of items.| 2 | Low | -- |
 | US 02.03.01 | As an owner, I want to select items from the list of items and delete the selected items. | 2 | Low | -- |
 | US 02.04.01 | As an owner, I want to sort the list of items by date, description, make, or estimated value by ascending or descending order. | 3 | Low | -- |
