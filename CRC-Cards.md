@@ -2,7 +2,7 @@
 #### Item
 | Responsibilities | Collaborators |
 | --- | ---| 
-| Holds the name of an item | |
+| Holds the name of an item | Tag |
 | Holds the date of acquisition for an item | |
 | Holds the make/brand of an item | |
 | Holds a description of an item | |
@@ -17,24 +17,26 @@
 | Responsibilities | Collaborators |
 | --- | --- | 
 | Displays an Item's details such as name, date, description, etc. | Item |
-| Displays photos associated with an Item | |
-| Handles user input to edit or delete Item properties | |
+| Displays photos associated with an Item | Tag |
+| Handles user input to edit or delete Item properties | TagManager |
 | Provides input validation for various types of Item data | |
 | Facilitates adding and removing photos to an Item | |
+| Allows user to add new tags to the tag manager | |
 
-#### ItemCollection
+#### ItemSet
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores a collection of Items | Item |
-| Calculates a total estimate value of the Items in the collection | ItemListView |
-|  |  |
+| Stores a set of Items | Item |
+| Calculates a total estimated value of the Items in the collection | ItemListView |
+|  | ItemFilter | 
 
 # Item List
 ## List
 #### ItemListFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the
+| Displays the ItemSet associated by the currently set filter | ItemSet|
+| Displays the total estimated value of the ItemSet| ItemFilter | 
 
 ## Filtering
 ### Filters
@@ -44,17 +46,20 @@
 | Displays currently set filters in a persistent preview view below the ItemList | ItemFilter |
 | Expands after swipe up into an editing screen for the filters applied to the ItemList | TagManager |
 | Provides an ItemFilter object from the current filtering settings | ItemDatabase | 
+| Allows user to filter by existing tags | |
+| Provides interface for user to add new tags | | 
 
 #### ItemFilter
 | Responsibilities | Collaborators |
 | --- | --- |
-| Encapsulates the currently selected filters from 
+| Encapsulates the currently selected filters from the ItemListFilterDialog | ItemListFilterDialog | 
 
 ### Tags
 #### TagManager
+Is a Singleton
 | Responsibilities | Collaborators |
 | --- | --- |
-| Holds a collection of user-defined tags |  |
+| Holds a collection of user-defined tags | Tag |
 | Receives and stores new tag definitions from the User | |
 | Deletes tags from the collection | |
 | Provides read access to the collection of tags | |
@@ -68,5 +73,15 @@
 # Database
 ## Items
 #### ItemDatabase
+Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- | 
+| Contains an instance of the Firestore Database with a reference to the Item collection | ItemFilter |
+| Returns an ItemSet after querying database based on ItemFilter  | ItemSet |
+| Returns a single Item given 
+
+## Tags
+#### TagDatabase
+Is a Singlton
+| Responsibilities | Collaborators |
+| --- | --- |
