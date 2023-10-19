@@ -85,3 +85,27 @@ Is a Singlton
 Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- |
+| Contains an instance of the Firestore Database with a reference to the Tag collection | ItemFilter |
+| Returns name and tag definition for querying database for items. | TagManager |
+
+# Photographs
+#### Camera
+| Responsibilities | Collaborators |
+| --- | --- |
+| Initialize and set up API to access the device's camera. | |
+| Capture images and save them | PhotographManager |
+| Handle user interactions, like the capture button click. | |
+
+#### Gallery
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create an intent to open the gallery app | |
+| Handle the gallery image selection request and result | |
+| Extract the URI of the selected image | PhotographManager |
+
+#### PhotographManager
+| Responsibilities | Collaborators |
+| --- | --- |
+| Manages the handling of photographs within the application | |
+| Provides the URI of an image for a specific item | Item |
+| Provides the ability to delete attached photographs for a specific item | Item |
