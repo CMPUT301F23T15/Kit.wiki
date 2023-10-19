@@ -92,20 +92,22 @@ Is a Singlton
 #### Camera
 | Responsibilities | Collaborators |
 | --- | --- |
-| Initialize and set up API to access the device's camera. | |
-| Capture images and save them | PhotographManager |
+| Initialize and set up API(CameraX) to access the device's camera. | |
+| Manage Canera Preview usin CameraX | |
 | Handle user interactions, like the capture button click. | |
+| Capture images and using Image Capture | PhotographManager |
+| Save the URI of the photos to the associated Items | Item |
 
 #### Gallery
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create an intent to open the gallery app | |
 | Handle the gallery image selection request and result | |
-| Extract the URI of the selected image | PhotographManager |
+| Extract the URI of the selected image and save it to the associated item | Item |
 
-#### PhotographManager
+#### UserProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Manages the handling of photographs within the application | |
-| Provides the URI of an image for a specific item | Item |
-| Provides the ability to delete attached photographs for a specific item | Item |
+| Generate Unique Username | |
+| Input and Display Name and Email | |
+| Allow edits on Name and Email | |
