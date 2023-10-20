@@ -3,22 +3,22 @@ Our product backlog can be found [here](Product-Backlog). Throughout the list of
 
 ## Halfway Point Deliverables
 First Priority:
-* US 01.01.01.01 - US 01.01.01.0.7
-* US 01.02.01
-* US 01.03.01
-* US 01.04.01
-* US 02.01.01
-* US 02.02.01
-* US 03.01.01
-* US 03.02.01
+* US 01.01.01.01 - US 01.01.01.0.7  - As an owner, I want to add an item to my items, with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.
+* US 01.02.01 - As an owner, I want to view an item and its details.
+* US 01.03.01 - As an owner, I want to edit the details of an item.
+* US 01.04.01 - As an owner, I want to delete an item.
+* US 02.01.01 - As an owner, I want to see a list of my items.
+* US 02.02.01 - As an owner, I want to see the total estimated value of the shown items in the list of items.
+* US 03.01.01 - As an owner, I want to define tags that can be used to categorize items.
+* US 03.02.01 - As an owner, I want to specify one or more tags for an item.
 
 With extra time:
-* US 02.03.01.01
-* US 02.03.01.02
-* US 02.04.01
-* US 03.03.01.01
-* US 03.03.01.02
-* US 03.05.01
+* US 02.03.01.01 - As an owner, I want to select multiple items in the list
+* US 02.03.01.02 - As an owner, I want to delete selected items
+* US 02.04.01 - As an owner, I want to sort the list of items by date, description, make, or estimated value by ascending or descending order.
+* US 03.03.01.01 - As an owner, I want to select multiple items in the list
+* US 03.03.01.02 - As an owner, I want to apply one or more tags to selected items
+* US 03.05.01 - As an owner, I want to filter the list of items by tags.
 
 # UI Mockups and Flowchart
 Using Figma, we created UI mockups and identified the flow between the various screens as demonstrated in our [mockup and flowchart wiki page.](UI-Mockup-and-Flowchart).
