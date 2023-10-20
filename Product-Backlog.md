@@ -59,5 +59,6 @@
 
 | User Story ID | Description | Story Points |  Risk Level | Status |
 | --- | ---| --- | ---| --- |
-| US 06.01.01 | As a user, I want a profile with a unique username. | 2 | Medium | -- |
+| US 06.01.01 | As a user, I want a profile with a unique username. | 2 | Medium| -- |
+| US 06.01.02 | As a user, I want a profile with a secure password (Stretch goal). | 2 | High| -- |
 
