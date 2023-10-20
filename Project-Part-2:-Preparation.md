@@ -11,6 +11,7 @@ First Priority:
 * US 02.02.01
 * US 03.01.01
 * US 03.02.01
+
 With extra time:
 * US 02.03.01.01
 * US 02.03.01.02
