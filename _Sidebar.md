@@ -3,7 +3,7 @@
 * [Project Part 2: Preparation](wiki/Project-Part-2:-Preparation)
 
 # Organization
-* [Meeting Notes](wiki/Meeting-Notes)
+* [[Meeting Notes]]
 * [Code Conventions](wiki/Code-Conventions)
 
 # Documentation
