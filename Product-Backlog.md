@@ -1,3 +1,5 @@
+*Deprecated: Please reference the project backlog found in the project section*
+
 ## Items
 | User Story ID | Description | Story Points |  Risk Level | Status |
 | --- | ---| --- | ---| --- |
