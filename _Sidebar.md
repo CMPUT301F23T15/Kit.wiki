@@ -3,9 +3,9 @@
 * ### [[Project Part 2: Preparation]]
 
 # Organization
-* [[Meeting Notes]]
-* [[Code Conventions]]
+* ### [[Meeting Notes]]
+* ### [[Code Conventions]]
 
 # Documentation
-* [[CRC Cards]]
-* [[UI Mockup and Flowchart]]
+* ### [[CRC Cards]]
+* ### [[UI Mockup and Flowchart]]
