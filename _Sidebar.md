@@ -1,11 +1,11 @@
-# [Home](wiki)
+# [[Home]]
 # Deliverables
-* [Project Part 2: Preparation](wiki/Project-Part-2:-Preparation)
+* [[Project Part 2: Preparation]]
 
 # Organization
 * [[Meeting Notes]]
-* [Code Conventions](wiki/Code-Conventions)
+* [[Code Conventions]]
 
 # Documentation
-* [CRC Cards](wiki/CRC-Cards)
-* [UI Mockups and Flowchart](wiki/UI-Mockup-and-Flowchart)
+* [[CRC Cards]]
+* [[UI Mockups and Flowchart]]
