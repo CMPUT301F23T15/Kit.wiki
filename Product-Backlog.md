@@ -2,13 +2,13 @@
 | User Story ID | Description | Story Points |  Risk Level | Status |
 | --- | ---| --- | ---| --- |
 | US 01.01.01 | As an owner, I want to add an item to my items, with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment. | 1 | Low | -- |
-| US 01.01.01.01 | As an owner I want to add an item to my collection of items | 1 | Low | -- |
-| US 01.01.01.02 | As an owner I want to store an acquisition date with an item | 1 | Low | -- |
-| US 01.01.01.03 | As an owner I want to store a description of the item with an item  | 1 | Low | -- |
-| US 01.01.01.04 | As an owner I want to store the make and model of the item with an item | 1 | Low | -- |
-| US 01.01.01.05 | As an owner I want to optionally store the serial number of the item with an item | 1 | Low | -- |
-| US 01.01.01.06 | As an owner I want to store an estimated value of the item with an item | 1 | Low | -- |
-| US 01.01.01.07 | As an owner I want to optionally store a comment about the item with an item | 1 | Low | -- |
+| US 01.01.01.01 | As an owner, I want to add an item to my collection of items | 1 | Low | -- |
+| US 01.01.01.02 | As an owner, I want to store an acquisition date with an item | 1 | Low | -- |
+| US 01.01.01.03 | As an owner, I want to store a description of the item with an item  | 1 | Low | -- |
+| US 01.01.01.04 | As an owner, I want to store the make and model of the item with an item | 1 | Low | -- |
+| US 01.01.01.05 | As an owner, I want to optionally store the serial number of the item with an item | 1 | Low | -- |
+| US 01.01.01.06 | As an owner, I want to store an estimated value of the item with an item | 1 | Low | -- |
+| US 01.01.01.07 | As an owner, I want to optionally store a comment about the item with an item | 1 | Low | -- |
 | US 01.02.01 | As an owner, I want to view an item and its details. | 1 | Low | -- |
 | US 01.03.01 | As an owner, I want to edit the details of an item. | 2 | Low | -- |
 | US 01.04.01 | As an owner, I want to delete an item. | 1 | Low | --|
@@ -60,5 +60,5 @@
 | User Story ID | Description | Story Points |  Risk Level | Status |
 | --- | ---| --- | ---| --- |
 | US 06.01.01 | As a user, I want a profile with a unique username. | 2 | Medium| -- |
-| US 06.01.02 | As a user, I want a profile with a secure password (Stretch goal). | 2 | High| -- |
+| US 06.01.01b | As a user, I want a profile with a secure password (Stretch goal). | 2 | High| -- |
 
