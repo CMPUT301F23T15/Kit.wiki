@@ -42,9 +42,8 @@ Is a Singlton
 | Returns a list of all item Makes | |
 | Deletes an item from the database | |
 | Deletes multiple items from the database | |
+| Interprets an ItemFilter to create a query for the database | |
 
-# Item List
-## List
 #### ItemListFragment
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -53,7 +52,6 @@ Is a Singlton
 | Allows user to open individual items to view | ItemDisplayFragment |
 
 ## Filtering
-### Filters
 #### ItemListFilterDialog
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -69,7 +67,7 @@ Is a Singlton
 | Encapsulates the currently selected filters from the ItemListFilterDialog | ItemListFilterDialog |
 | | ItemDatabase |
 
-# Tags
+## Tags
 #### Tag
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -102,6 +100,7 @@ Is a Singlton
 | Handle the gallery image selection request and result | |
 | Extract the URI of the selected image and save it to the associated item | Item |
 
+# User Profile
 #### UserProfileFragment
 | Responsibilities | Collaborators |
 | --- | --- |
