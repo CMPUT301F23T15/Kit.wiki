@@ -81,7 +81,7 @@ Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- |
 | Contains an instance of the Firestore Database with a reference to the Tag collection | ItemFilter |
-| Returns name and tag definition for querying database for items. | TagManager |
+| Maintains a list of Tags based on the contents of the database | TagManager |
 | Accepts new tags to add to the database | |
 | Deletes tags from the database | |
 
