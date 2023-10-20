@@ -2,15 +2,15 @@
 #### Item
 | Responsibilities | Collaborators |
 | --- | ---| 
-| Holds the name of an item | Tag |
-| Holds the date of acquisition for an item | ItemDisplayView |
-| Holds the make/brand of an item | ItemDatabase |
-| Holds a description of an item | ItemSet |
-| Holds the model of an item | ItemListFragment |
-| Holds the serial number of an item | |
-| Holds the value of an item | |
-| Holds owner comments about an item | |
-| Holds collection of URI for images of an item | |
+| Holds the name of an Item | Tag |
+| Holds the date of acquisition for an Item | ItemDisplayView |
+| Holds the make/brand of an Item | ItemDatabase |
+| Holds a description of an Item | ItemSet |
+| Holds the model of an Item | ItemListFragment |
+| Holds the serial number of an Item | |
+| Holds the value of an Item | |
+| Holds owner comments about an Item | |
+| Holds collection of URI for images of an Item | |
 | Holds a collection of Tags 
 
 #### ItemDisplayFragment
@@ -21,7 +21,7 @@
 | Has a toggle between view and edit modes | TagManager |
 | In edit mode, the user can edit all fields of the item | Gallery |
 | Provides input validation for various types of Item data | Camera |
-| Allows user to add new tags to the tag manager by adding new tags to the item| |
+| Allows the user to add new tags to the tag manager by adding new tags to the item| |
 
 #### ItemSet
 | Responsibilities | Collaborators |
