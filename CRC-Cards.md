@@ -100,6 +100,13 @@ Is a Singlton
 | Handle the gallery image selection request and result | |
 | Extract the URI of the selected image and save it to the associated item | Item |
 
+#### ImageReader
+| Responsibilities | Collaborators |
+| --- | --- |
+| Process captured images to extract serial numbers | Camera |
+| Implement OCR techniques for extracting serial number | |
+| Identify barcodes from the captured images | Item |
+
 # User Profile
 #### UserProfileFragment
 | Responsibilities | Collaborators |
