@@ -10,7 +10,7 @@
 | Holds the serial number of an Item | |
 | Holds the value of an Item | |
 | Holds owner comments about an Item | |
-| Holds collection of URI for images of an Item | |
+| Holds a collection of URI for images of an Item | |
 | Holds a collection of Tags 
 
 #### ItemDisplayFragment
@@ -36,7 +36,7 @@ Is a Singlton
 | --- | --- | 
 | Contains an instance of the Firestore Database with a reference to the Item collection | ItemFilter |
 | Contains a reference to a collection of Item Makes | ItemSet |
-| Returns an ItemSet after querying database based on ItemFilter  | ItemDisplayFragment |
+| Returns an ItemSet after querying the database based on ItemFilter  | ItemDisplayFragment |
 | Returns a single Item requested by a key | ItemListFragment |
 | Maintains a list of all item makes based on the Makes collection | |
 | Returns a list of all item Makes | |
@@ -47,9 +47,9 @@ Is a Singlton
 #### ItemListFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the ItemSet associated by the currently set filter | ItemSet|
+| Displays the ItemSet associated with the currently set filter | ItemSet|
 | Displays the total estimated value of the ItemSet| ItemListFilterDialog | 
-| Allows user to open individual items to view | ItemDisplayFragment |
+| Allows the user to open individual items to view | ItemDisplayFragment |
 
 ## Filtering
 #### ItemListFilterDialog
@@ -58,8 +58,8 @@ Is a Singlton
 | Displays currently set filters in a persistent preview view below the ItemList | ItemFilter |
 | Expands after swipe up into an editing screen for the filters applied to the ItemList | TagDatabase |
 | Provides an ItemFilter object from the current filtering settings | ItemDatabase | 
-| Allows user to filter by existing tags | |
-| Provides interface for user to add new tags | | 
+| Allows the user to filter by existing tags | |
+| Provides an interface for the user to add new tags | | 
 
 #### ItemFilter
 | Responsibilities | Collaborators |
@@ -88,7 +88,7 @@ Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- |
 | Initialize and set up API(CameraX) to access the device's camera. | |
-| Manage Canera Preview usin CameraX | |
+| Manage Canera Preview using CameraX | |
 | Handle user interactions, like the capture button click. | |
 | Capture images and using Image Capture | PhotographManager |
 | Save the URI of the photos to the associated Items | Item |
