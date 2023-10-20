@@ -1,6 +1,6 @@
 # [[Home]]
 # Deliverables
-* [[Project Part 2: Preparation]]
+* ### [[Project Part 2: Preparation]]
 
 # Organization
 * [[Meeting Notes]]
