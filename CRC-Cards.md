@@ -88,9 +88,9 @@ Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- |
 | Initialize and set up API(CameraX) to access the device's camera. | |
-| Manage Canera Preview using CameraX | |
+| Manage Camera Preview using CameraX | |
 | Handle user interactions, like the capture button click. | |
-| Capture images and using Image Capture | PhotographManager |
+| Capture images and using Image Capture | |
 | Save the URI of the photos to the associated Items | Item |
 
 #### Gallery
