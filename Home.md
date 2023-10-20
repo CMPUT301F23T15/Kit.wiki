@@ -1,4 +1,4 @@
 Welcome to the Kit wiki!
 
 ## Deliverables
-[[Project Part 2: Deliverables]]
+[[Project Part 2: Preparation]]
