@@ -36,7 +36,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Displays the ItemSet associated by the currently set filter | ItemSet|
-| Displays the total estimated value of the ItemSet| ItemFilter | 
+| Displays the total estimated value of the ItemSet| ItemListFilterDialog | 
 
 ## Filtering
 ### Filters
@@ -44,7 +44,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Displays currently set filters in a persistent preview view below the ItemList | ItemFilter |
-| Expands after swipe up into an editing screen for the filters applied to the ItemList | TagManager |
+| Expands after swipe up into an editing screen for the filters applied to the ItemList | TagDatabase |
 | Provides an ItemFilter object from the current filtering settings | ItemDatabase | 
 | Allows user to filter by existing tags | |
 | Provides interface for user to add new tags | | 
@@ -55,15 +55,6 @@
 | Encapsulates the currently selected filters from the ItemListFilterDialog | ItemListFilterDialog | 
 
 ### Tags
-#### TagManager
-Is a Singleton
-| Responsibilities | Collaborators |
-| --- | --- |
-| Holds a collection of user-defined tags | Tag |
-| Receives and stores new tag definitions from the User | |
-| Deletes tags from the collection | |
-| Provides read access to the collection of tags | |
-
 #### Tag
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -77,8 +68,12 @@ Is a Singlton
 | Responsibilities | Collaborators |
 | --- | --- | 
 | Contains an instance of the Firestore Database with a reference to the Item collection | ItemFilter |
-| Returns an ItemSet after querying database based on ItemFilter  | ItemSet |
-| Returns a single Item given 
+| Contains a reference to a collection of item Makes | ItemSet |
+| Returns an ItemSet after querying database based on ItemFilter  | |
+| Returns a single Item requested by a key | |
+| Returns a list of all item Makes | |
+| Deletes an item from the database | |
+| Deletes multiple items from the database | |
 
 ## Tags
 #### TagDatabase
@@ -87,6 +82,8 @@ Is a Singlton
 | --- | --- |
 | Contains an instance of the Firestore Database with a reference to the Tag collection | ItemFilter |
 | Returns name and tag definition for querying database for items. | TagManager |
+| Accepts new tags to add to the database | |
+| Deletes tags from the database | |
 
 # Photographs
 #### Camera
