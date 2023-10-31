@@ -16,3 +16,4 @@
 
 ## Oct 31, 2023 - 4:15pm
 * Attendees: Mahmud, Aryan, Hunter, Jesse, Hassan
+* TODO:
