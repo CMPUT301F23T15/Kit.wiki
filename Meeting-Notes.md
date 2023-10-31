@@ -19,7 +19,8 @@
 TODO:
 * MainActivity --> Create ListView Fragment
 * Finalize .xml for itemList (colors, balance)
-* Create functionality to add, view, and edit items
+  * Create functionality to add, view, and edit items
 * Create .xml for viewing/adding item
-* Create functionality for deletion (will need to select multiple, for now one is fine)
+* Create functionality for deletion 
+  * Need to select multiple, for now, one is fine
 
