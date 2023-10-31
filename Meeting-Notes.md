@@ -1,4 +1,4 @@
-# Meeting Minutes - Oct 11, 2023 - 3pm 
+## Oct 11, 2023 - 3pm 
 
 * All 6 members present at the meeting
 * Setting Up Initial Tasks 
@@ -13,3 +13,6 @@
 * Brainstormed some ideas to make the app unique
   * Menu Buttons at the bottom
 * Discussed Project Part 2 Deliverables
+
+## Oct 31, 2023 - 4:15pm
+* Attendees: Mahmud, Aryan, Hunter, Jesse, Hassan
