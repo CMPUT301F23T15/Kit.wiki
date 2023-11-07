@@ -29,11 +29,12 @@
 * Troubleshooting existing issues in the code
 * Finalize what needs to be done by Friday's Halfway checkpoint submission
 * Each member said what they are working on and how it is going 
-* Aryan will work on Click Listener 
-* Bertina will work on Project Backlog 
-* Hunter will work on UML Mockups
+* Aryan will work on Click Listener, Managing Tags, Lookup Tags, Add Tags
+* Bertina will work on CRC Cards, JavaDocs, Project backlog
+* Hunter will work on UML Mockups, Delete Items, Selection Mode, SelectListeners
 * Mahmud will work on Testing
-* Jesse will work on Adding Items and Total Item Value
+* Jesse will work on Add Items, Balance Sheet, JavaDocs, UML Classes
+* Hassan will work on View Item, Edit Item
 
 
 
