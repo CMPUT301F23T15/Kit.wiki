@@ -17,6 +17,7 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 * [Oct 31, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#oct-31-2023---415pm)
 * [Nov 7, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#nov-7-2023---215-pm)
 
+
 ## Documentation
 * [Project Backlog Table Format](https://github.com/CMPUT301F23T15/Kit/wiki/Product-Backlog)
 * [Project Backlog Kanban Table ](https://github.com/orgs/CMPUT301F23T15/projects/1)
@@ -29,4 +30,10 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 
 
 ## Project Part 3 Deliverables
+* UML Class Diagram
+* Product Backlog
+* User Interface Mockups and Storyboard Sequences
+* Sprint Planning and Reviews
+* Demo Video
+
 
