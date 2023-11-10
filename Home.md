@@ -18,10 +18,10 @@ In Track is an app that will assist in making a household inventory. It will all
 * [Nov 7, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#nov-7-2023---215-pm)
 
 ## Documentation
-[Project Backlog Table Format](https://github.com/CMPUT301F23T15/Kit/wiki/Product-Backlog)
-[Project Backlog Kanban Table ](https://github.com/orgs/CMPUT301F23T15/projects/1)
-[CRC Cards](https://github.com/CMPUT301F23T15/Kit/wiki/CRC-Cards)
-[UI MockUp and Flow Chart](https://github.com/CMPUT301F23T15/Kit/wiki/UI-Mockup-and-Flowchart)
+* [Project Backlog Table Format](https://github.com/CMPUT301F23T15/Kit/wiki/Product-Backlog)
+* [Project Backlog Kanban Table ](https://github.com/orgs/CMPUT301F23T15/projects/1)
+* [CRC Cards](https://github.com/CMPUT301F23T15/Kit/wiki/CRC-Cards)
+* [UI MockUp and Flow Chart](https://github.com/CMPUT301F23T15/Kit/wiki/UI-Mockup-and-Flowchart)
 
 
 ## Project Part 2 Deliverables
