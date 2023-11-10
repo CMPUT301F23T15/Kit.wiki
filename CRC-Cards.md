@@ -30,20 +30,6 @@
 | Calculates a total estimated value of the Items in the collection | ItemListView |
 |  | ItemFilter | 
 
-#### ItemDatabase
-Is a Singlton
-| Responsibilities | Collaborators |
-| --- | --- | 
-| Contains an instance of the Firestore Database with a reference to the Item collection | ItemFilter |
-| Contains a reference to a collection of Item Makes | ItemSet |
-| Returns an ItemSet after querying the database based on ItemFilter  | ItemDisplayFragment |
-| Returns a single Item requested by a key | ItemListFragment |
-| Maintains a list of all item makes based on the Makes collection | |
-| Returns a list of all item Makes | |
-| Deletes an item from the database | |
-| Deletes multiple items from the database | |
-| Interprets an ItemFilter to create a query for the database | |
-
 #### ItemListFragment
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -67,12 +53,6 @@ Is a Singlton
 | Encapsulates the currently selected filters from the ItemListFilterDialog | ItemListFilterDialog |
 | | ItemDatabase |
 
-## Tags
-#### Tag
-| Responsibilities | Collaborators |
-| --- | --- |
-| Stores name string of Tag | TagManager |
-| Stores color code of the Tag |  |
 
 #### TagDatabase
 Is a Singlton
