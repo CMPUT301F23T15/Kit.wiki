@@ -30,7 +30,7 @@ We could have more frequent check-ins using Discord rather than waiting for team
 * Hunter will work on UML Mockups, Delete Items, Selection Mode, SelectListeners
 * Mahmud will work on Testing
 * Jesse will work on Add Items, Balance Sheet, JavaDocs, UML Classes
-* Hassan will work on View Item, Edit Item
+* Hassan will work on View Item, Edit Item, UI Mockups
 ## Retrospective
 ### What went well
 The coding is coming along great and we did well in the feedback of part 2. 
