@@ -34,7 +34,7 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 
 
 ## Project Part 3 Deliverables
-* UML Class Diagram
+* [UML Class Diagram](https://github.com/CMPUT301F23T15/Kit/assets/10354759/c47bc0a8-4c99-41e7-b66b-08d87845cf8c)
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T15/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T15/Kit/wiki/UI-Mockup-and-Flowchart)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F23T15/Kit/wiki/Sprint-Planning-and-Reviews)
