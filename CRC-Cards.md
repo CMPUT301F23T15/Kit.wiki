@@ -33,9 +33,33 @@
 #### ItemListFragment
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays the ItemSet associated with the currently set filter | ItemSet|
+| Displays the Recyclerview | ItemListController |
 | Displays the total estimated value of the ItemSet| ItemListFilterDialog | 
 | Allows the user to open individual items to view | ItemDisplayFragment |
+| Listens for clicks on the ItemViewHolders within the RecyclerView | ItemViewHolder |
+| Provides interface to select and delete multiple items | |
+
+#### ItemListController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Initializes first query for the ItemFirestoreAdapter | ItemListFragment |
+| Provides the total item set value to the Fragment | ItemSet| 
+| Deletes items from the database (will be restructured) | ItemFirestoreAdapter |
+| Observes the lifecycle of the ItemListFragment | FirestoreManager |
+
+#### ItemFirestoreAdapter
+| Responsibilities | Collaborators | 
+| --- | --- |
+| Populates the Recyclerview with documents from the Database according to a query | ItemListFragment |
+| Attaches click listeners to the ItemViewHolders | ItemViewHolder |
+
+
+#### FirestoreManager
+Singleton
+| Responsibilities | Collaborators |
+| --- | --- |
+| Provides collection references | ItemListController | 
+| Maintains a connection to the database | |
 
 ## Filtering
 #### ItemListFilterDialog
@@ -51,17 +75,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Encapsulates the currently selected filters from the ItemListFilterDialog | ItemListFilterDialog |
-| | ItemDatabase |
-
-
-#### TagDatabase
-Is a Singlton
-| Responsibilities | Collaborators |
-| --- | --- |
-| Contains an instance of the Firestore Database with a reference to the Tag collection | ItemFilter |
-| Maintains a list of Tags based on the contents of the database | TagManager |
-| Accepts new tags to add to the database | |
-| Deletes tags from the database | |
+| | |
 
 # Photographs
 #### Camera
