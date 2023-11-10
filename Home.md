@@ -5,7 +5,7 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 ## Team Members:
 | Name | CCID | Github Username |
 | --- | ---| ---| 
-| Bertina | bertina |  |
+| Bertina | bertina | bertina3107 |
 | Hunter | hpullish |  |
 | Mahmud | majamal |  |
 | Aryan | askumar1 |  |
