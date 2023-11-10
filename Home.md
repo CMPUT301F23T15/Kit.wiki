@@ -12,6 +12,9 @@ In Track is an app that will assist in making a household inventory. It will all
 * Jesse jpgoertz
 * Hassan mhchaudh
 
+## Meeting Minutes
+[Meeting Notes](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes)
+
 
 ## Project Part 2 Deliverables
 [Part 2 Deliverables](https://github.com/CMPUT301F23T15/Kit/wiki/Project-Part-2%3A-Preparation)
