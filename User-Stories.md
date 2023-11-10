@@ -1,28 +1,35 @@
-<img width="1254" alt="Screen Shot 2023-11-10 at 1 58 49 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/b0ad40ab-e07a-47c7-9418-fae4cbe3edea">
 
-<img width="1225" alt="Screen Shot 2023-11-10 at 2 00 28 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/67e35923-fd3e-42db-8d2b-29c610423400">
+<img width="1249" alt="Screen Shot 2023-11-10 at 2 20 34 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/8e4cdbb0-8f18-45a3-a8fb-72c7c97387a2">
 
-<img width="1272" alt="Screen Shot 2023-11-10 at 2 01 29 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/f23f0189-17ae-4987-a09e-e587075e858f">
+<img width="1247" alt="Screen Shot 2023-11-10 at 2 20 49 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/1bf632a9-e795-406d-9bca-ab62d61efd5f">
 
-<img width="1265" alt="Screen Shot 2023-11-10 at 2 01 54 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/858f6c5a-ef5c-4859-8ecb-b684b8e1d11b">
+<img width="1242" alt="Screen Shot 2023-11-10 at 2 21 07 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/9752f19e-1546-479c-966c-3332b10e616c">
 
-<img width="1259" alt="Screen Shot 2023-11-10 at 2 02 05 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/fa7c930f-d81c-4bb6-a272-f4b2c15ff391">
+<img width="1186" alt="Screen Shot 2023-11-10 at 2 21 23 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/03fa3d22-0210-4e5c-abe8-e0058fe69865">
 
-<img width="1255" alt="Screen Shot 2023-11-10 at 2 02 16 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/6978a73a-bee0-4da1-9e24-67e5d8e73ba4">
+<img width="1184" alt="Screen Shot 2023-11-10 at 2 21 40 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/cf2dd88f-4346-4b31-aa58-7b7a23ca2f6b">
 
-<img width="1257" alt="Screen Shot 2023-11-10 at 2 02 38 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/381672ab-adab-4445-ba96-ae58ccc292eb">
+<img width="1184" alt="Screen Shot 2023-11-10 at 2 22 16 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/666da3f6-64f3-49a3-bd1d-c538205ba43e">
 
-<img width="1276" alt="Screen Shot 2023-11-10 at 2 02 49 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/ad5fcb5f-8361-43ef-b27a-6d07ea41c58f">
+<img width="1209" alt="Screen Shot 2023-11-10 at 2 21 55 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/515bb2e0-51aa-411e-b09c-9c17b2f04946">
 
-<img width="1271" alt="Screen Shot 2023-11-10 at 2 03 00 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/567e646a-deac-4fee-8414-de9eb6dc1d90">
+<img width="1181" alt="Screen Shot 2023-11-10 at 2 22 40 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/fe49ecdc-9964-4a86-92f0-d784642d6196">
 
-<img width="1265" alt="Screen Shot 2023-11-10 at 2 03 10 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/1b230ace-ada0-43b4-a5b5-fad7f0bf6bfe">
+<img width="1193" alt="Screen Shot 2023-11-10 at 2 22 56 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/a5568cdd-5bb6-46c9-9196-537019b2daf2">
 
-<img width="1256" alt="Screen Shot 2023-11-10 at 2 03 21 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/a4a7e7de-7885-4ec4-b406-8deddce43dec">
+<img width="1170" alt="Screen Shot 2023-11-10 at 2 23 09 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/4b772772-0697-46c1-835a-03379cf4826a">
 
-<img width="1253" alt="Screen Shot 2023-11-10 at 2 03 38 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/61d338b0-9cd8-4d91-a941-cc63f064a8cd">
+<img width="1175" alt="Screen Shot 2023-11-10 at 2 23 29 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/270f54fe-1329-450e-a5e5-3e1d9eb46ede">
 
-<img width="1254" alt="Screen Shot 2023-11-10 at 2 03 50 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/31519157-8d61-42df-be64-5d07c7b3ea68">
+<img width="1179" alt="Screen Shot 2023-11-10 at 2 23 42 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/aad11621-4f2c-407a-baf6-cf7d69d0d200">
+
+<img width="1179" alt="Screen Shot 2023-11-10 at 2 23 57 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/770a0cd1-5bce-4a55-a581-89874a59cc96">
+
+<img width="1173" alt="Screen Shot 2023-11-10 at 2 24 16 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/ece33988-bf93-4490-906a-8abef55e3f15">
+
+<img width="1205" alt="Screen Shot 2023-11-10 at 2 24 38 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/8fe14aea-7cc2-45e9-9273-43c8e94fcb74">
+
+<img width="1193" alt="Screen Shot 2023-11-10 at 2 24 52 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/9547dd5e-ad6a-40ce-971a-5375c7bd6929">
 
 <img width="1223" alt="Screen Shot 2023-11-10 at 2 04 06 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/ca40330d-d99c-4fc3-8b25-ae40123d300f">
 
@@ -52,10 +59,19 @@
 
 <img width="1177" alt="Screen Shot 2023-11-10 at 2 07 26 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/29128967-d08c-4ad4-8d66-2b45eb833e53">
 
+<img width="1184" alt="Screen Shot 2023-11-10 at 2 09 41 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/c1145f1a-ca62-4e62-830f-763f59282a89">
 
+<img width="1184" alt="Screen Shot 2023-11-10 at 2 09 54 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/fd6be3e6-20b2-483f-b794-1a35a6bfa53f">
 
+<img width="1191" alt="Screen Shot 2023-11-10 at 2 10 04 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/494732f2-388e-4daa-858a-2ec41a3c3f53">
 
+<img width="1188" alt="Screen Shot 2023-11-10 at 2 10 19 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/dc1c5aea-3a53-4b16-bbbd-449f9f8e404d">
 
+<img width="1175" alt="Screen Shot 2023-11-10 at 2 10 31 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/bbb9d556-bb3d-47fd-ab86-87b64e55fafb">
+
+<img width="1175" alt="Screen Shot 2023-11-10 at 2 10 43 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/7b006a88-8d66-4889-9fb2-627d5c95f543">
+
+<img width="1180" alt="Screen Shot 2023-11-10 at 2 10 55 PM" src="https://github.com/CMPUT301F23T15/Kit/assets/116847981/77568be8-d553-4a17-b464-8e52eb2c0814">
 
 
 
