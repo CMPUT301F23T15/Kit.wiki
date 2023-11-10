@@ -14,6 +14,7 @@ In Track is an app that will assist in making a household inventory. It will all
 
 
 ## Project Part 2 Deliverables
+[Part 2 Deliverables](https://github.com/CMPUT301F23T15/Kit/wiki/Project-Part-2%3A-Preparation)
 
 
 ## Project Part 3 Deliverables
