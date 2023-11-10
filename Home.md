@@ -6,11 +6,11 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 | Name | CCID | Github Username |
 | --- | ---| ---| 
 | Bertina | bertina | bertina3107 |
-| Hunter | hpullish |  |
-| Mahmud | majamal |  |
-| Aryan | askumar1 |  |
-| Jesse | jpgoertz |  |
-| Hassan  | mhchaudh |  |
+| Hunter | hpullish | HunterPullishy |
+| Mahmud | majamal | majamal014 |
+| Aryan | askumar1 | aryankumar2811 |
+| Jesse | jpgoertz | Jesse-Goertzen |
+| Hassan  | mhchaudh | mhchaudh |
 
 ## Meeting Minutes
 * [Oct 11, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#oct-11-2023---3pm)
