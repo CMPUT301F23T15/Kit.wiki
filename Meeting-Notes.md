@@ -52,6 +52,13 @@
 **Attendees**
 | **Jesse**| **Hunter**| **Mahmud**| **Aryan**| **Hassan**| **Bertina**|
 | ----- | ------ | ------ | ----- | ------ | ------- |
-|  |  |  | Travelling |  |  |
+| Yes | Yes  | Yes  | Travelling | Yes  | Yes  |
+
+- Mahmud to work on Input validation
+- Hassan to work on filtering (Jesse assist)
+- Jesse and Aryan to work on Tags
+- Hunter and Bertina to work on Users and authentication
+- Hassan will message the TA asking for clarification and advice on the scanning item input.
+- Jesse will email customer (prof) for clarification on some of the user stories.
  
 
