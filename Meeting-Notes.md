@@ -36,5 +36,22 @@
 * Jesse will work on Add Items, Balance Sheet, JavaDocs, UML Classes
 * Hassan will work on View Item, Edit Item
 
+## Nov 15, 20223 - 4:00 pm
+### Agenda
+- Discuss rewrite
+    - Decide merge status
+- Delegate user stories for next week.
+    - Filtering
+    - Input assertion (Date picker, value formatting, maximum string lengths, etc)
+    - Add existing tags from database
+    - Color picking for tags
+    - Other ideas?
+- Plan next meeting date
 
+### Notes
+**Attendees**
+| **Jesse**| **Hunter**| **Mahmud**| **Aryan**| **Hassan**| **Bertina**|
+| ----- | ------ | ------ | ----- | ------ | ------- |
+|  |  |  | Travelling |  |  |
+ 
 
