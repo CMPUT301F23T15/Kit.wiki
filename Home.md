@@ -16,6 +16,7 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 * [Oct 11, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#oct-11-2023---3pm)
 * [Oct 31, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#oct-31-2023---415pm)
 * [Nov 7, 2023](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#nov-7-2023---215-pm)
+* [Nov 15, 20223 - 4:00 pm](https://github.com/CMPUT301F23T15/Kit/wiki/Meeting-Notes#nov-15-20223---400-pm)
 
 
 ## Documentation
