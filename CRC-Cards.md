@@ -71,7 +71,10 @@
 | --- | --- |
 | Add new tags to the database and to item | --- |
 | Add tags to all selected items | ItemListFragment |
-| Add existing tags if they were sleected  | --- |
+| Add existing tags if they were selected  | --- |
+| Compares two lists of tags lexicographically | ItemListController |
+| ItemViewHolder holds a collection of tags | ItemViewHolder |
+| Allows the user to add new tags to the tag manager by adding new tags to the item| ItemListController |
 
 #### ItemAdapter
 | Responsibilities | Collaborators | 
