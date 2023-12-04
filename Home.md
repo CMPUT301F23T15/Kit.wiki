@@ -43,4 +43,12 @@ KIT, short for KeepIn Track is an app that will assist in making a household inv
 * [Instructions](https://github.com/CMPUT301F23T15/Kit/wiki/Instructions)
 * [CRC Cards](https://github.com/CMPUT301F23T15/Kit/wiki/CRC-Cards)
 
+## Project Part 4 Deliverables
+* [UML Class Diagram]
+* [User Stories]
+* [Product Backlog]
+* [User Interface Mockups and Storyboard Sequences]
+* [Sprint Planning and Reviews]
+* [Instructions]
+* [CRC Cards]
 
