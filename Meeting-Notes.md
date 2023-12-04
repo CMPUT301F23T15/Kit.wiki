@@ -36,7 +36,7 @@
 * Jesse will work on Add Items, Balance Sheet, JavaDocs, UML Classes
 * Hassan will work on View Item, Edit Item
 
-## Nov 15, 20223 - 4:00 pm
+## Nov 15, 2023 - 4:00 pm
 ### Agenda
 - Discuss rewrite
     - Decide merge status
