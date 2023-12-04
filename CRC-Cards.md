@@ -27,23 +27,27 @@
 | Holds the model of an Item | ItemListFragment |
 | Holds the serial number of an Item | |
 
+#### ItemListController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Handles data management and manipulation | ItemListFragment |
+| Applies a set of filters to Item List | ItemList |
+| Compares two lists of tags lexicographically | Tag |
+| Sorts Item in the list based on specified sort state | ItemList |
+| Initializes the first query for the ItemFirestoreAdapter | ItemListFragment |
+| Provides the total item set value to the Fragment | ItemSet| 
+| Deletes items from the database| ItemFirestoreAdapter |
+| Observes the lifecycle of the ItemListFragment | FirestoreManager |
+
 #### ItemDisplayFragment
 | Responsibilities | Collaborators |
 | --- | --- | 
 | Displays an Item's details such as name, date, description, etc. | Item |
 | Displays photos associated with an Item | Tag |
-| Has a toggle between view and edit modes | TagManager |
 | In edit mode, the user can edit all fields of the item | Gallery |
 | Provides input validation for various types of Item data | Camera |
 | Allows the user to add new tags to the tag manager by adding new tags to the item| |
-
-#### ItemListController
-| Responsibilities | Collaborators |
-| --- | --- |
-| Initializes first query for the ItemFirestoreAdapter | ItemListFragment |
-| Provides the total item set value to the Fragment | ItemSet| 
-| Deletes items from the database (will be restructured) | ItemFirestoreAdapter |
-| Observes the lifecycle of the ItemListFragment | FirestoreManager |
+| Allows the user to add new tags to multiple items| |
 
 #### ItemFirestoreAdapter
 | Responsibilities | Collaborators | 
