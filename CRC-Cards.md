@@ -1,5 +1,20 @@
-# Items
-#### Item
+# User Profile 
+#### Profile Activity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create Account with Email and Password using Firestore Database | Firebase |
+| User Sign In with Email and Password | Firebase |
+| Delete Account from Firestore Database | Firebase |
+
+# Scanner Activity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Capture barcodes using camera | Camera |
+| Identify barcodes from the captured images | |
+| Processes Barcode and transfers data to item details | Item |
+
+# Item  
+#### Item View Holder
 | Responsibilities | Collaborators |
 | --- | ---| 
 | Holds the name of an Item | Tag |
@@ -94,17 +109,6 @@ Singleton
 | Handle the gallery image selection request and result | |
 | Extract the URI of the selected image and save it to the associated item | Item |
 
-#### ImageReader
-| Responsibilities | Collaborators |
-| --- | --- |
-| Process captured images to extract serial numbers | Camera |
-| Implement OCR techniques for extracting serial number | |
-| Identify barcodes from the captured images | Item |
 
-# User Profile
-#### ProfileActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Create Account with Email and Password | |
-| User Sign In with Email and Password | |
-| Delete Account | |
+
+
