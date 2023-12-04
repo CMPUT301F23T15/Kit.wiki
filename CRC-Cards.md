@@ -10,7 +10,7 @@
 #### Scanner Activity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Capture barcodes using camera | Camera |
+| Capture barcodes using camera | Camera Activity |
 | Identify barcodes from the captured images | |
 | Processes Barcode and transfers data to item details | Item |
 
@@ -18,51 +18,57 @@
 #### Item View Holder
 | Responsibilities | Collaborators |
 | --- | ---| 
-| Holds the name of an Item | Tag |
-| Holds the date of acquisition for an Item | ItemDisplayView |
-| Holds a description of an Item | ItemSet |
+| Holds the name of an Item | |
+| Holds the date of acquisition for an Item | |
+| Holds a description of an Item |  |
 | Holds a collection of Tags | |
 | Holds the value of an Item | |
+| Holds the model of an Item |  |
+| Holds the serial number of an Item | |
 | Holds a collection of URI for images of an Item | |
 | Displays one image as a thumbnail of an item | | 
-| Holds the model of an Item | ItemListFragment |
-| Holds the serial number of an Item | |
+
 
 #### Item List Controller
 | Responsibilities | Collaborators |
 | --- | --- |
 | Handles data management and manipulation | ItemListFragment |
-| Applies a set of filters to Item List | ItemList |
-| Compares two lists of tags lexicographically | Tag |
-| Sorts Item in the list based on specified sort state | ItemList |
+| Applies a set of filters to Item List | ItemListFragment |
+| Compares two lists of tags lexicographically | AddTagFragment |
+| Sorts Item in the list based on specified sort state | ItemListFragment |
 | Initializes the first query for the ItemFirestoreAdapter | ItemListFragment |
-| Provides the total item set value to the Fragment | ItemSet| 
+| Provides the total item set value to the Fragment | ItemSet | 
 | Deletes items from the database| ItemFirestoreAdapter |
 | Observes the lifecycle of the ItemListFragment | FirestoreManager |
+| Allows the user to add new tags to multiple items| AddTagFragment |
+| Allows the user to add new tags to the tag manager by adding new tags to the item| AddTagFragment |
 
 #### Item Edit Fragment
 | Responsibilities | Collaborators |
 | --- | --- | 
 | Initializes a button to handle the creation or update of an item in Firestore Database | Firestore | 
 | Initializes the image carousel for adding and deleting images | ImageCarousel |
-| Allows selection to add images from gallery | --- |
-| Allows to either choose images from the gallery or take pictures | --- |  
-| Creates new tags if they do not already exist in dropdown tag list | Tag | 
-| Validates mandatory fields for an item prior to creation or update | ItemView Holder | 
+| Allows selection to add images from gallery | Camera Activity |
+| Allows to either choose images from the gallery or take pictures | Camera Activity |  
+| Creates new tags if they do not already exist in dropdown tag list | AddTagFragment | 
+| Validates mandatory fields for an item prior to creation or update | ItemViewHolder | 
  
-
-
-
-
 #### ItemDisplayFragment
 | Responsibilities | Collaborators |
 | --- | --- | 
+| Initializes a button to handle the creation or update of an item in Firestore Database | Firestore | 
+| Initializes the image carousel that displays the images associated with the item | ImageCarousel |
 | Displays an Item's details such as name, date, description, etc. | Item |
-| Displays photos associated with an Item | Tag |
-| In edit mode, the user can edit all fields of the item | Gallery |
-| Provides input validation for various types of Item data | Camera |
-| Allows the user to add new tags to the tag manager by adding new tags to the item| |
-| Allows the user to add new tags to multiple items| |
+| Displays photos associated with an Item | AddTagFragment |
+| In edit mode, the user can edit all fields of the item | ItemEditFragment |
+| Provides input validation for various types of Item data | ItemeditFragment |
+| Loads item details if editing an existing item | ItemEditFragment |
+
+
+
+
+
+
 
 #### ItemFirestoreAdapter
 | Responsibilities | Collaborators | 
