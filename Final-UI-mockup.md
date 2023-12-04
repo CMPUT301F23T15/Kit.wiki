@@ -1,0 +1,1 @@
+![](https://www.figma.com/file/8EYxZTPhNI4BxjIQub7ehf/Kit-UI-Layout?type=design&node-id=0%3A1&mode=design&t=af8NbXB1PTAEO8Bp-1)
