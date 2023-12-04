@@ -102,9 +102,9 @@ Singleton
 | Identify barcodes from the captured images | Item |
 
 # User Profile
-#### UserProfileFragment
+#### ProfileActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Generate Unique Username | |
-| Input and Display Name and Email | |
-| Allow edits on Name and Email | |
+| Create Account with Email and Password | |
+| User Sign In with Email and Password | |
+| Delete Account | |
