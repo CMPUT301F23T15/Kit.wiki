@@ -54,3 +54,27 @@ The system is working for the halfway checkpoint. Some sourcecode have Javadocs 
 
 
 ***
+
+# Sprint 3
+## Planning
+* Aryan will work on Camera Integration.
+* Bertina will work on CRC Cards, Project Backlog, Documentation, and Profile/Users.
+* Hunter will work on UML Mockups, Profile/Users.
+* Mahmud will work on Testing.
+* Jesse will work on XML, tag functionality, camera integration, color overhaul, and scanning. JavaDocs and UML Classes. 
+* Hassan will work on filtering, sorting, JavaDocs, and UI mockups.
+## Retrospective
+### What went well
+The coding is coming along great and we expect to finish everything on time
+### What could be improved
+Split up user stories more evenly between team members.
+## Review
+### Work Completed
+* Everything else except what's below
+### Work Not Completed
+* UML MockUps
+* camera setup
+* Testing
+* CRC cards
+### Current System State
+The system is working for the final submission deadline. 
