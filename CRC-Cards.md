@@ -5,6 +5,7 @@
 | Create Account with Email and Password using Firestore Database | Firebase |
 | User Sign In with Email and Password | Firebase |
 | Delete Account from Firestore Database | Firebase |
+| Creates individual user collections | FireStore Manager|
 
 # Firestore Database
 #### FirestoreManager
