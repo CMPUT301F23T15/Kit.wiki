@@ -19,14 +19,13 @@
 | --- | ---| 
 | Holds the name of an Item | Tag |
 | Holds the date of acquisition for an Item | ItemDisplayView |
-| Holds the make/brand of an Item | ItemDatabase |
 | Holds a description of an Item | ItemSet |
+| Holds a collection of Tags | |
+| Holds the value of an Item | |
+| Holds a collection of URI for images of an Item | |
+| Displays one image as a thumbnail of an item | | 
 | Holds the model of an Item | ItemListFragment |
 | Holds the serial number of an Item | |
-| Holds the value of an Item | |
-| Holds owner comments about an Item | |
-| Holds a collection of URI for images of an Item | |
-| Holds a collection of Tags 
 
 #### ItemDisplayFragment
 | Responsibilities | Collaborators |
@@ -37,22 +36,6 @@
 | In edit mode, the user can edit all fields of the item | Gallery |
 | Provides input validation for various types of Item data | Camera |
 | Allows the user to add new tags to the tag manager by adding new tags to the item| |
-
-#### ItemSet
-| Responsibilities | Collaborators |
-| --- | --- |
-| Stores a set of Items | Item |
-| Calculates a total estimated value of the Items in the collection | ItemListView |
-|  | ItemFilter | 
-
-#### ItemListFragment
-| Responsibilities | Collaborators |
-| --- | --- |
-| Displays the Recyclerview | ItemListController |
-| Displays the total estimated value of the ItemSet| ItemListFilterDialog | 
-| Allows the user to open individual items to view | ItemDisplayFragment |
-| Listens for clicks on the ItemViewHolders within the RecyclerView | ItemViewHolder |
-| Provides interface to select and delete multiple items | |
 
 #### ItemListController
 | Responsibilities | Collaborators |
