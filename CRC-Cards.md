@@ -6,7 +6,8 @@
 | User Sign In with Email and Password | Firebase |
 | Delete Account from Firestore Database | Firebase |
 
-# Scanner Activity
+# Scanning Barcodes
+#### Scanner Activity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Capture barcodes using camera | Camera |
@@ -27,7 +28,7 @@
 | Holds the model of an Item | ItemListFragment |
 | Holds the serial number of an Item | |
 
-#### ItemListController
+#### Item List Controller
 | Responsibilities | Collaborators |
 | --- | --- |
 | Handles data management and manipulation | ItemListFragment |
@@ -38,6 +39,20 @@
 | Provides the total item set value to the Fragment | ItemSet| 
 | Deletes items from the database| ItemFirestoreAdapter |
 | Observes the lifecycle of the ItemListFragment | FirestoreManager |
+
+#### Item Edit Fragment
+| Responsibilities | Collaborators |
+| --- | --- | 
+| Initializes a button to handle the creation or update of an item in Firestore Database | Firestore | 
+| Initializes the image carousel for adding and deleting images | ImageCarousel |
+| Allows selection to add images from gallery | --- |
+| Allows to either choose images from the gallery or take pictures | --- |  
+| Creates new tags if they do not already exist in dropdown tag list | Tag | 
+| Validates mandatory fields for an item prior to creation or update | ItemView Holder | 
+ 
+
+
+
 
 #### ItemDisplayFragment
 | Responsibilities | Collaborators |
