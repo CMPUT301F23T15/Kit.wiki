@@ -7,8 +7,8 @@
 | Delete Account from Firestore Database | Firebase |
 | Creates individual user collections | FireStore Manager|
 
-# Firestore Database
-#### FirestoreManager
+# Firebase Database
+#### Firebase Manager
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allows creation of user accounts | Profile Activity |
