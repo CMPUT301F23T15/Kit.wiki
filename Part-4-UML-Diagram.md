@@ -1,4 +1,4 @@
-Due to the scale of the app, the UML was split into a few different graphs to keep it readable. There are references to classes from other graphs that are blank to keep it small, but there are notes referencing where to look for the expanded view of those classes.
+Due to the scale of the app, the UML was split into a few different graphs to keep it readable (and because PlantUML could not generate that big of a graph). There are references to classes from other graphs that are blank to keep it small, but there are notes referencing where to look for the expanded view of those classes.
 
 # Main App Functionality
 ![image](https://github.com/CMPUT301F23T15/Kit/assets/10354759/c46595f5-0344-417d-b903-a0b01c1cc156)
